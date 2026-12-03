@@ -30,8 +30,5 @@ Antonia Caroca
 
 El código y los archivos del repositorio permiten revisar la implementación. Los bocetos, pruebas e iteraciones no documentados deben incorporarse con evidencia original.
 
-## Video demostrativo
-Pendiente de incorporar un registro audiovisual original del funcionamiento.
-
 ## Portafolio
 [Ver portafolio](https://2605-ac.github.io/Portafolio/)
