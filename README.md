@@ -32,3 +32,7 @@ El código y los archivos del repositorio permiten revisar la implementación.
 
 ## Portafolio
 [Ver portafolio](https://2605-ac.github.io/Portafolio/)
+
+## Video demostrativo
+
+[Ver demostración de Lámina de Interfaz](https://youtube.com/shorts/Xdv8WcqAmeE?si=qNimegIc-Ef-8IUM)
